@@ -45,7 +45,7 @@ transition: all 0.3s ease;
     transform:translateY(-5px);
 
 }
-/** hero section **/
+
 .hero{
     display:flex;
     align-items: center;
@@ -287,7 +287,6 @@ transform:translateY(-3px);
     background-color: #A88968;
     transform: translateY(-3px);
 }
-/* CONTACT SECTION */
 
 .contact {
     padding: 70px 10%;
@@ -338,7 +337,7 @@ transform:translateY(-3px);
 .contact-form button:hover {
     background-color: #A88968;
 }
-/* FOOTER SECTION */
+
 
 .footer {
     background-color: #25231F;
@@ -397,7 +396,7 @@ transform:translateY(-3px);
     font-size: 13px;
     color: #D6CFC5;
 }
-/* RESPONSIVE DESIGN */
+
 
 @media (max-width: 768px) {
 
@@ -436,7 +435,7 @@ transform:translateY(-3px);
         flex-direction: column;
     }
 }
-/* DISCOUNT SECTION */
+
 
 .discount {
     background-color: #25231F;
